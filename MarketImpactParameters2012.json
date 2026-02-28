@@ -1,0 +1,77 @@
+{
+  "year": 2012,
+  "regions": [
+    "US_Large",
+    "US_Small",
+    "Canada_Large",
+    "Canada_Small",
+    "Europe_Developed",
+    "Europe_Emerging",
+    "Asia_Developed",
+    "Asia_Emerging",
+    "Latam",
+    "Frontier"
+  ],
+  "parameters": {
+    "a1": {
+      "US_Large": 687.44,
+      "US_Small": 701.63,
+      "Canada_Large": 862.00,
+      "Canada_Small": 862.00,
+      "Europe_Developed": 768.95,
+      "Europe_Emerging": 761.93,
+      "Asia_Developed": 980.63,
+      "Asia_Emerging": 1225.76,
+      "Latam": 1384.20,
+      "Frontier": 1584.20
+    },
+    "a2": {
+      "US_Large": 0.70,
+      "US_Small": 0.47,
+      "Canada_Large": 0.65,
+      "Canada_Small": 0.65,
+      "Europe_Developed": 0.75,
+      "Europe_Emerging": 0.73,
+      "Asia_Developed": 0.70,
+      "Asia_Emerging": 0.75,
+      "Latam": 0.75,
+      "Frontier": 0.65
+    },
+    "a3": {
+      "US_Large": 0.72,
+      "US_Small": 0.69,
+      "Canada_Large": 0.83,
+      "Canada_Small": 0.83,
+      "Europe_Developed": 0.60,
+      "Europe_Emerging": 0.59,
+      "Asia_Developed": 0.72,
+      "Asia_Emerging": 0.70,
+      "Latam": 0.83,
+      "Frontier": 1.00
+    },
+    "a4": {
+      "US_Large": 0.45,
+      "US_Small": 0.60,
+      "Canada_Large": 0.52,
+      "Canada_Small": 0.52,
+      "Europe_Developed": 0.50,
+      "Europe_Emerging": 0.50,
+      "Asia_Developed": 0.58,
+      "Asia_Emerging": 0.50,
+      "Latam": 0.50,
+      "Frontier": 0.40
+    },
+    "b1": {
+      "US_Large": 0.98,
+      "US_Small": 0.97,
+      "Canada_Large": 0.97,
+      "Canada_Small": 0.95,
+      "Europe_Developed": 0.90,
+      "Europe_Emerging": 0.88,
+      "Asia_Developed": 0.92,
+      "Asia_Emerging": 0.86,
+      "Latam": 0.86,
+      "Frontier": 0.82
+    }
+  }
+}
